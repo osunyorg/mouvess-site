@@ -75,6 +75,10 @@ from = "/actualites/agenda/index.html"
 to = "/agenda/"
 
 [[redirects]]
+from = "/2026-1/index.html"
+to = "/2026/"
+
+[[redirects]]
 from = "/qui-sommes-nous-1/equipe/jonathan-jeremiasz/index.html"
 to = "/personnes/jonathan-jeremiasz/"
 
