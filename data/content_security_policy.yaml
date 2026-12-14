@@ -15,4 +15,5 @@ allowed_domains:
   - "vimeo.com"
   - "player.vimeo.com"
   - "vumbnail.com"
+  - "tally.so"
   - "9cb79152.sibforms.com"
